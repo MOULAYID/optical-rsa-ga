@@ -1,0 +1,7 @@
+case,topology,capacity_cap,base_demands,stress_demands,witness_link_slots,link_slots,target_fraction,added_demands,added_link_slots,pilot_admission,certificate_in_pool,seed_1000,seed_1001,seed_1002,seed_1003,seed_1004
+demands_1,Link.csv,9,12,24,81,81,1.0,12,32,5,True,1,1,1,1,1
+30_demands_1,Link.csv,13,30,38,115,117,0.8,8,10,2,True,1,1,0,0,0
+30_demands_2,Link.csv,12,30,39,108,108,1.0,9,16,2,True,0,1,0,1,0
+30_demands_3,Link.csv,12,30,33,106,108,0.6,3,5,2,True,0,0,0,1,1
+30_demands_4,Link.csv,12,30,40,108,108,1.0,10,13,3,True,0,1,1,0,1
+20_demands_1,Link1.csv,7,20,23,120,154,0.4,3,24,2,False,0,1,0,0,1

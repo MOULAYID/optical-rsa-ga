@@ -1,0 +1,7 @@
+case,cost_lower_bound,cut_peak_bound,nsga_points,random_points,pooled_points,nsga_min_cost,peak_at_nsga_min_cost,nsga_min_peak,cost_at_nsga_min_peak,hv_ref_cost,hv_ref_peak,nsga_median_hv,random_median_hv,route_preparation_seconds
+demands_1,712,9,3,3,3,712,13,9,770,937,14,0.96584158,1.0,0.010554
+30_demands_1,1516,13,8,7,8,1516,22,13,1813,2139,25,0.856700875,0.874207665,0.027608
+30_demands_2,1516,12,6,6,6,1516,20,12,1794,2196,24,0.878576095,0.89353364,0.053745
+30_demands_3,1516,12,7,8,8,1516,22,12,1880,2085,24,0.779748905,0.84788937,0.040742
+30_demands_4,1516,12,7,6,7,1516,20,12,1884,2236,23,0.86725049,0.88497359,0.063893
+20_demands_1,942,6,12,9,11,942,28,7,1388,2003,30,0.854656085,0.9242856500000001,0.111742

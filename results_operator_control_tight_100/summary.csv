@@ -1,0 +1,7 @@
+case,cost_lower_bound,cut_peak_bound,capacity_cap,adaptive_points,uniform_points,pooled_points,hv_ref_cost,hv_ref_peak,route_preparation_seconds
+demands_1,712,9,9,1,1,1,865,10,0.011714
+30_demands_1,1516,13,13,1,1,1,2139,14,0.080525
+30_demands_2,1516,12,12,1,1,1,2235,13,0.043189
+30_demands_3,1516,12,12,1,1,1,2151,13,0.046813
+30_demands_4,1516,12,12,1,1,1,2244,13,0.087102
+20_demands_1,942,6,7,1,1,1,2036,8,0.169554
