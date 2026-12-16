@@ -1,6 +1,12 @@
 # Optical RSA with Genetic Algorithms
 
-Research code for the Routing and Spectrum Assignment (RSA) problem in elastic optical networks. This repository began as a **Master’s research project at Université Clermont Auvergne in 2021**, studying genetic algorithms and reinforcement learning for optical network routing and spectrum allocation.
+This research repository studies genetic algorithms for routing and spectrum assignment in elastic optical networks. The experiments compare single-objective and multi-objective methods, adaptive operator selection, and performance on stress instances.
+
+## Read the evidence
+
+- [Baseline benchmark](benchmark.py) and [multi-objective solver](pareto_rsa.py) are entry points for the experiments.
+- [Stress cases](STRESS_CASES.md) describe the harder instances and their construction.
+- [Operator-control experiments](OPERATOR_CONTROL.md) explain the paired comparisons. Interpret the results within the supplied topologies, demand sets, and run budgets.
 
 The project now includes reproducible single-objective and multi-objective experiments, adaptive operator selection, verified feasible stress instances, and paired statistical comparisons. The experiments use two supplied network topologies and six demand sets, plus six generated stress demand sets on the same topologies.
 
