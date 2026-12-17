@@ -1,0 +1,13 @@
+case,decoder,runs,full_admission_rate,median_hypervolume,median_seconds
+demands_1,original,10,1.0,1.0,0.1829875
+demands_1,repair,10,1.0,1.0,0.798156
+30_demands_1,original,10,0.1,0.0,0.471718
+30_demands_1,repair,10,0.8,1.0,3.658757
+30_demands_2,original,10,0.4,0.0,0.43775549999999996
+30_demands_2,repair,10,0.9,0.9869729985788726,3.5811515
+30_demands_3,original,10,0.3,0.0,0.2568065
+30_demands_3,repair,10,0.8,0.986780905752754,1.8879555
+30_demands_4,original,10,0.6,0.9657957244655582,0.3009595
+30_demands_4,repair,10,1.0,1.0,2.25239
+20_demands_1,original,10,0.8,0.9554414784394251,0.288348
+20_demands_1,repair,10,1.0,1.0,1.6099245

@@ -6,6 +6,7 @@ from dataclasses import dataclass
 from itertools import groupby, pairwise
 from math import inf
 
+from allocation_repair import repair
 from rsa import candidate_routes, decode, edge_key, order_crossover, validate
 
 Point = tuple[int, int]
@@ -155,7 +156,7 @@ def select_survivors(individuals, population_size, rng):
 
 def search(
     links, demands, routes, seed, *, population_size=64, generations=40,
-    evolve=True, adaptive=False, uniform_operators=False, operator_log=None,
+    evolve=True, adaptive=False, uniform_operators=False, operator_log=None, repair_blocked=False,
 ):
     if adaptive and uniform_operators:
         raise ValueError("Choose one operator selection policy")
@@ -188,6 +189,8 @@ def search(
     def evaluate(genome):
         nonlocal evaluations
         (blocked, peak), assignments = decode(demands, routes, *genome)
+        if repair_blocked and blocked:
+            (blocked, peak), assignments = repair(demands, routes, assignments)
         cost = sum(costs[assignment.nodes] for assignment in assignments.values())
         evaluations += 1
         if blocked == 0:

@@ -48,6 +48,8 @@ On six synthetic, tighter-capacity stress cases, both Q-learning and the uniform
 
 Additional experiment descriptions and reports are in [PARETO.md](PARETO.md), [ADAPTIVE.md](ADAPTIVE.md), [OPERATOR_CONTROL.md](OPERATOR_CONTROL.md), and [STRESS_CASES.md](STRESS_CASES.md).
 
+The [allocation repair experiment](REPAIR.md) evaluates a bounded rerouting step that improved full admission on five of six stress cases in a ten-seed pilot, with increased runtime.
+
 ## Getting started
 
 Tested with Python 3.14. From the project root, install the dependencies, run the checks, and reproduce the original single-objective benchmark:
