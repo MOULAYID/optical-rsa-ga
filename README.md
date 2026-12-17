@@ -1,6 +1,6 @@
 # Optical RSA with Genetic Algorithms
 
-This research repository studies genetic algorithms for routing and spectrum assignment in elastic optical networks. The experiments compare single-objective and multi-objective methods, adaptive operator selection, and performance on stress instances.
+Research code for the Routing and Spectrum Assignment (RSA) problem in elastic optical networks. This repository began as a **Master’s research project at Université Clermont Auvergne in 2021**, studying genetic algorithms and reinforcement learning for optical network routing and spectrum allocation.
 
 ## Read the evidence
 
@@ -21,6 +21,10 @@ The implemented RSA model assigns each demand a simple route and a contiguous bl
 On the original six instances, the single-objective GA admitted every demand and matched the proven minimum peak spectrum on five instances. See [the single-objective report](README.md#reproduce-the-research) for reproduction commands and the generated result files.
 
 For the multi-objective experiments, the goals are minimizing **total link routing cost** and **peak spectrum usage**. The adaptive operator selector is Q-learning. Its control selects uniformly at random from the same four operator regimes.
+
+![Pareto trade-offs between routing cost and peak spectrum](results_pareto/pareto.png)
+
+The plot shows the observed nondominated schedules for the six original instances. Lower values on both axes are preferable. See [the Pareto study](PARETO.md) for methods and results.
 
 On six synthetic, tighter-capacity stress cases, both Q-learning and the uniform control used 100 matched seeds and 2,624 evaluations per run. Neither method showed a statistically significant advantage in full admission, hypervolume, or runtime after adjusting for the 18 per-instance comparisons. Uniform selection had a higher observed full-admission rate in five of six cases, though the confidence intervals include effects in both directions.
 
@@ -94,4 +98,4 @@ The original thesis research topic was **“A genetic algorithm enhanced with ma
 
 ## License and attribution
 
-No license file is included yet. Add the license you choose when creating the GitHub repository. Cite this repository and the original project documentation when reusing the research results.
+This project is available under the [MIT License](LICENSE). Cite this repository and the original project documentation when reusing the research results.
