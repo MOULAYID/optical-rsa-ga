@@ -50,6 +50,10 @@ Additional experiment descriptions and reports are in [PARETO.md](PARETO.md), [A
 
 The [allocation repair experiment](REPAIR.md) evaluates a bounded rerouting step that improved full admission on five of six stress cases in a ten-seed pilot, with increased runtime.
 
+The [100-seed repair study](results_factorial_100/REPORT.md) compares uniform and Q-learning operator selection with and without repair across six stress instances. Repair significantly improved admission on five instances after Holm correction, with additional runtime. Q-learning showed no significant advantage over uniform selection in these tests. The report includes paired effects, confidence intervals, and plots.
+
+![Paired repair effects with 95% confidence intervals](results_factorial_100/repair_effects.png)
+
 ## Getting started
 
 Tested with Python 3.14. From the project root, install the dependencies, run the checks, and reproduce the original single-objective benchmark:
@@ -86,6 +90,15 @@ python analyze_operator_control.py --full-admission --results results_operator_c
 Each stochastic run uses seeds 0–99 for a 100-seed experiment. By default, the multi-objective algorithms evaluate 64 initial candidates and 40 batches of 64 offspring, for 2,624 candidate evaluations per run. Reduce runtime while developing with `--seeds 2 --generations 3 --population 16`.
 
 The benchmark writes per-run CSV records, pooled Pareto coordinates, convergence checkpoints, plots, and JSON schedules. Every schedule in the reported fronts is checked independently for route validity, path-length limits, spectrum capacity, and link-slot conflicts. Hypervolume is normalized against the pooled empirical front for that instance. Read the experiment report for the exact reference points, paired statistics, and limits.
+
+Reproduce the 100-seed repair study using seeds 2000–2099:
+
+```powershell
+python benchmark_factorial.py --seeds 100 --start-seed 2000 --output results_factorial_100
+python report_factorial.py --seeds 100 --results results_factorial_100
+```
+
+The benchmark resumes from existing checkpoints. Use a new output directory for fresh timings. The implementation and analysis are in [benchmark_factorial.py](benchmark_factorial.py), [analyze_factorial.py](analyze_factorial.py), and [report_factorial.py](report_factorial.py).
 
 ## Notes on interpreting the experiments
 
